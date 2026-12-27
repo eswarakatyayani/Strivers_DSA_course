@@ -1,0 +1,9 @@
+Thumb rule:
+
+dp[n]=fib(n-1,dp) + fib(n-2,dp);
+
+or
+
+min of both of them...
+consider left right; 
+min of them with some adding constants
