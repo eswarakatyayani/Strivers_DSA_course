@@ -1,5 +1,11 @@
 // Shortest Common Supersequence
 
+/*
+The Shortest Common Supersequence (SCS) is the shortest string that contains both given strings as subsequences, without changing the order of characters. 
+We can combine the two strings by keeping their common characters only once and including all remaining characters in the correct order.
+*/
+
+
 import java.util.*;
 class Solution {
     // Function to return the shortest common supersequence of two strings
