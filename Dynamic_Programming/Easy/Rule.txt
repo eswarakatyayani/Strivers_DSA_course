@@ -1,9 +1,12 @@
-Thumb rule:
+Thumb rules:
 
+1)
 dp[n]=fib(n-1,dp) + fib(n-2,dp);
 
-or
-
+2)
 min of both of them...
 consider left right; 
 min of them with some adding constants
+
+3) 
+pick or not pick if there is no recurrance relation like Mathematical Induction.
